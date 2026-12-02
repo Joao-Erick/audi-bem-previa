@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Audibem Centro Auditivo | Exames auditivos e aparelhos auditivos em Garanhuns</title>
+<meta name="description" content="Audiometria, imitanciometria, teste da orelhinha e adaptação de aparelhos auditivos em Garanhuns (PE). Atendimento próximo, com agendamento pelo WhatsApp.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fontes/lora.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:"Lora";src:url(fontes/lora.ttf) format("truetype");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Lora";src:url(fontes/lora-italico.ttf) format("truetype");font-weight:400 700;font-style:italic;font-display:swap}
+@font-face{font-family:"Inter";src:url(fontes/inter-400.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Inter";src:url(fontes/inter-500.woff) format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:"Inter";src:url(fontes/inter-600.woff) format("woff");font-weight:600 700;font-display:swap}
+:root{--tinta:#26282c;--mar:#7a5a00;--mar-claro:#fdf1c7;--areia:#f3f1ec;--creme:#fafaf7;--sol:#f5c518;--amarelo:#f5c518;--texto:#1d2a31;--suave:#55656d;--linha:#e2dccf;--serif:"Lora",Georgia,serif;--sans:"Inter",system-ui,sans-serif;--r:18px;--max:1160px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);color:var(--texto);background:var(--creme);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* faixa de prévia */
+.previa{background:#111214;color:#ecebe6;font-size:13px;text-align:center;padding:8px 16px;letter-spacing:.01em}
+.previa b{color:var(--sol);font-weight:600}
+/* cabeçalho */
+header{position:sticky;top:0;z-index:20;background:rgba(251,248,242,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+.topo{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+.marca-simbolo{width:40px;height:40px;flex:none}
+.marca-nome{font-family:var(--serif);font-size:22px;font-weight:600;color:var(--tinta);line-height:1;letter-spacing:-.01em}
+.marca-nome small{display:block;font-family:var(--sans);font-size:10.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--mar);margin-top:5px}
+nav{display:flex;align-items:center;gap:28px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:var(--suave)}
+nav a:hover{color:var(--tinta)}
+.botao{display:inline-flex;align-items:center;gap:10px;background:var(--amarelo);color:var(--tinta);text-decoration:none;font-weight:600;font-size:15.5px;padding:14px 24px;border-radius:999px;transition:background .2s,transform .2s}
+.botao:hover{background:#e6b400;transform:translateY(-1px)}
+.botao svg{width:20px;height:20px;fill:currentColor}
+.botao.claro{background:transparent;color:var(--tinta);box-shadow:inset 0 0 0 1.5px var(--tinta)}
+.botao.claro:hover{background:var(--tinta);color:#fff}
+nav .botao{color:var(--tinta);padding:11px 20px;font-size:14.5px}
+/* hero */
+.hero{padding:72px 0 88px;overflow:hidden}
+.hero-grade{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.rotulo{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--mar)}
+.rotulo:before{content:"";width:22px;height:2px;background:var(--sol)}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.4rem,5vw,3.9rem);line-height:1.06;letter-spacing:-.02em;color:var(--tinta);margin:20px 0 22px;text-wrap:balance}
+h1 em{font-style:italic;color:var(--mar)}
+.hero p.lead{font-size:19px;color:var(--suave);max-width:33em}
+.acoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.selo{display:inline-flex;align-items:center;gap:12px;margin-top:34px;padding:12px 18px 12px 14px;background:#fff;border:1px solid var(--linha);border-radius:14px;font-size:14px;color:var(--suave);text-decoration:none}
+.selo strong{font-size:22px;color:var(--tinta);font-family:var(--serif);font-weight:600}
+.estrelas{color:var(--sol);letter-spacing:2px;font-size:15px}
+/* arte do hero: audiograma */
+.arte{position:relative;aspect-ratio:1/1;max-width:500px;justify-self:end;width:100%}
+.ondas{position:absolute;inset:0}
+.cartao-audio{position:absolute;left:8%;right:0;bottom:0;background:#fff;border-radius:var(--r);box-shadow:0 30px 60px -30px rgba(15,43,58,.35);padding:20px 22px 16px;border:1px solid var(--linha)}
+.cartao-audio h3{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--suave);display:flex;justify-content:space-between}
+.cartao-audio h3 span{color:var(--mar)}
+.cartao-audio svg{margin-top:10px;width:100%;height:auto}
+.cartao-audio p{font-size:11.5px;color:var(--suave);margin-top:6px}
+/* seções */
+section{padding:96px 0}
+.cabeca{max-width:640px;margin-bottom:52px}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,3.6vw,2.8rem);line-height:1.12;letter-spacing:-.015em;color:var(--tinta);margin-top:14px;text-wrap:balance}
+h2 em{font-style:italic;color:var(--mar)}
+.cabeca p{color:var(--suave);margin-top:16px;font-size:18px}
+.servicos{background:#fff;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--creme);border:1px solid var(--linha);border-radius:var(--r);padding:28px 24px 26px;display:flex;flex-direction:column;gap:12px}
+.card .ico{width:52px;height:52px;border-radius:14px;background:var(--mar-claro);display:grid;place-items:center;color:var(--mar)}
+.card .ico svg{width:28px;height:28px}
+.card h3{font-family:var(--serif);font-size:21px;font-weight:600;color:var(--tinta);line-height:1.2;margin-top:6px}
+.card p{font-size:15.5px;color:var(--suave);line-height:1.55}
+.card .para{margin-top:auto;padding-top:10px;font-size:13px;font-weight:600;color:var(--mar)}
+/* etapas */
+.etapas{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:e;border-top:1px solid var(--linha)}
+.etapa{padding:28px 26px 0 0;position:relative}
+.etapa:before{counter-increment:e;content:"0" counter(e);display:block;font-family:var(--serif);font-size:15px;font-style:italic;color:var(--mar);margin-bottom:14px}
+.etapa:after{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:var(--sol)}
+.etapa h3{font-size:19px;font-weight:600;color:var(--tinta);margin-bottom:8px}
+.etapa p{font-size:15.5px;color:var(--suave)}
+/* sinais */
+.sinais{background:var(--tinta);color:#e8f0ef}
+.sinais h2{color:#fff}
+.sinais h2 em{color:var(--sol)}
+.sinais .cabeca p{color:#c9c9c4}
+.sinais .rotulo{color:var(--sol)}
+.lista-sinais{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;list-style:none}
+.lista-sinais li{border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:20px 22px;font-size:16px;line-height:1.5;display:flex;gap:14px}
+.lista-sinais li:before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:50%;background:var(--sol)}
+.nota{margin-top:28px;font-size:14px;color:#a9a9a3}
+/* profissional */
+.prof-grade{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.retrato{aspect-ratio:4/5;border-radius:24px;background:linear-gradient(160deg,var(--mar-claro),var(--areia));border:1px dashed #b9c9c5;display:grid;place-items:center;text-align:center;color:var(--mar);font-size:14px;font-weight:500;padding:24px;position:relative;overflow:hidden}
+.retrato svg{width:46%;opacity:.55;margin:0 auto 14px}
+.prof p{color:var(--suave);font-size:17.5px;margin-top:16px}
+.ident{margin-top:26px;padding:18px 22px;border-left:3px solid var(--sol);background:#fff;border-radius:0 12px 12px 0}
+.ident strong{display:block;font-family:var(--serif);font-size:21px;color:var(--tinta);font-weight:600}
+.ident span{font-size:14.5px;color:var(--suave)}
+.confirmar{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:#fff3d6;color:#8a5a00;border:1px solid #f0d28e;border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:2px}
+/* avaliações */
+.aval{background:var(--areia)}
+.aval-caixa{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:center;background:#fff;border:1px solid var(--linha);border-radius:24px;padding:40px 44px}
+.nota-grande{font-family:var(--serif);font-size:84px;line-height:.9;color:var(--tinta);font-weight:500}
+.nota-grande small{display:block;font-family:var(--sans);font-size:14px;color:var(--suave);margin-top:10px}
+.aval-caixa .estrelas{font-size:24px;letter-spacing:4px}
+.aval-caixa p{color:var(--suave);margin-top:8px;max-width:30em}
+/* local */
+.local-grade{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.info{background:#fff;border:1px solid var(--linha);border-radius:24px;padding:36px}
+.info h3{font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--mar);margin-bottom:10px}
+.info+.info{}
+.info .bloco+.bloco{margin-top:28px;padding-top:26px;border-top:1px solid var(--linha)}
+.info address{font-style:normal;font-size:18px;color:var(--tinta);line-height:1.5}
+table.horas{width:100%;border-collapse:collapse;font-size:16px}
+table.horas td{padding:9px 0;border-bottom:1px solid var(--linha)}
+table.horas td:last-child{text-align:right;color:var(--tinta);font-weight:500;font-variant-numeric:tabular-nums}
+table.horas tr:last-child td{border:0}
+.fechado{color:var(--suave)!important;font-weight:400!important}
+.mapa{border-radius:24px;overflow:hidden;background:var(--mar-claro);position:relative;min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;text-decoration:none;color:var(--tinta)}
+.mapa svg.ruas{position:absolute;inset:0;width:100%;height:100%}
+.mapa .pino{position:absolute;left:50%;top:42%;transform:translate(-50%,-100%);width:46px}
+.mapa .rotulo-mapa{position:relative;background:#fff;border-radius:999px;padding:12px 20px;font-weight:600;font-size:15px;align-self:flex-start;box-shadow:0 10px 30px -12px rgba(15,43,58,.4)}
+/* faq */
+.faq{max-width:820px}
+details{border-bottom:1px solid var(--linha);padding:22px 0}
+summary{cursor:pointer;list-style:none;font-family:var(--serif);font-size:21px;font-weight:500;color:var(--tinta);display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-family:var(--sans);font-weight:400;color:var(--mar);font-size:26px;line-height:1;transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--suave);margin-top:12px;font-size:16.5px;max-width:42em}
+/* cta final */
+.final{background:var(--amarelo);color:var(--tinta);text-align:center;padding:88px 0}
+.final h2{color:var(--tinta);margin:0 auto;max-width:18em}
+.final h2 em{color:var(--tinta)}
+.final p{color:#4a4224;margin:16px auto 32px;max-width:34em;font-size:18px}
+.final .botao{background:var(--tinta);color:#fff}
+.final .botao:hover{background:#000}
+footer{background:var(--tinta);color:#c4c4bf;font-size:14px;padding:44px 0 32px}
+.rodape{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+footer strong{color:#fff;font-weight:600}
+.credito{margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:#9c9c96}
+.credito a{text-decoration:none;display:inline-flex;align-items:center;gap:8px;color:#d6e2e2}
+.credito img{height:18px;width:auto}
+:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+.pilares{background:var(--tinta);color:#ecebe6;padding:26px 0}
+.pilares .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.pilar{display:flex;align-items:center;gap:14px}
+.pilar svg{width:40px;height:40px;flex:none;padding:8px;border-radius:50%;background:var(--amarelo);fill:none;stroke:var(--tinta);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pilar b{display:block;font-size:15.5px;color:#fff;font-weight:600}
+.pilar span{font-size:13.5px;color:#bdbdb6}
+.rotulo-mapa-rua{position:absolute;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#7d7a70}
+/* logotipo em texto (a logo oficial entra quando a Audibem enviar) */
+.logo{display:flex;align-items:center;gap:6px;text-decoration:none;color:var(--tinta)}
+.logo b{display:flex;align-items:flex-start;gap:3px;font-family:var(--sans);font-weight:700;font-size:23px;letter-spacing:.08em;line-height:1}
+.logo svg{width:15px;height:18px;margin-top:-7px}
+.logo small{display:block;font-size:9.5px;font-weight:500;letter-spacing:.42em;text-transform:lowercase;color:var(--suave);margin-top:4px}
+.foto-hero{position:relative;border-radius:28px;overflow:visible;max-width:540px;justify-self:end;width:100%}
+.foto-hero img{width:100%;height:auto;border-radius:28px;aspect-ratio:828/546;object-fit:cover;box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
+.foto-hero .faixa-amarela{position:absolute;left:-18px;top:28px;bottom:-18px;width:62%;background:var(--amarelo);border-radius:28px;z-index:-1}
+.foto-hero .cartao-audio{left:auto;right:-14px;bottom:-56px;width:72%}
+.cards{grid-template-columns:repeat(3,1fr)}
+.foto-larga{margin-bottom:48px;border-radius:24px;overflow:hidden;aspect-ratio:828/804;max-height:520px;width:100%}
+.foto-larga img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.retrato-foto{border-radius:24px;overflow:hidden;position:relative;max-width:440px}
+.retrato-foto img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:86% center}
+.retrato-foto:after{content:"";position:absolute;right:-1px;bottom:-1px;width:38%;height:10px;background:var(--amarelo)}
+.marcos{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.marcos span{background:#fff;border:1px solid var(--linha);border-radius:999px;padding:8px 16px;font-size:14px;color:var(--tinta);font-weight:500}
+.marcos span b{color:var(--mar)}
+.depo{background:var(--tinta);color:#ecebe6}
+.depo .wrap{position:relative}
+.depo .google{position:absolute;right:24px;top:30px;display:flex;align-items:center;gap:14px;text-decoration:none;color:#c9c9c4;font-size:14px;border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:14px 20px}
+.depo .google strong{font-family:var(--serif);font-size:40px;color:#fff;font-weight:500;line-height:1}
+.depo .google:hover{border-color:var(--amarelo)}
+.depo h2{color:#fff}.depo h2 em{color:var(--amarelo)}.depo .rotulo{color:var(--amarelo)}.depo .cabeca p{color:#c9c9c4}
+.videos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:900px}
+.video{aspect-ratio:4/5;border-radius:20px;border:1.5px dashed rgba(245,197,24,.55);background:linear-gradient(160deg,#33353a,#202125);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:20px;color:#c9c9c4;font-size:14px}
+.video i{width:64px;height:64px;border-radius:50%;background:var(--amarelo);display:grid;place-items:center}
+.video i:before{content:"";border-left:18px solid var(--tinta);border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.video b{color:#fff;font-size:15px}
+@media (max-width:980px){
+ .pilares .wrap{grid-template-columns:1fr 1fr}
+ .depo .google{position:static;margin:-20px 0 30px;display:inline-flex}
+ .foto-hero{justify-self:center;margin-bottom:60px}
+ .videos{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .videos .video:nth-child(3){display:none}
+ nav a:not(.botao){display:none}
+ .hero-grade,.prof-grade,.local-grade{grid-template-columns:1fr}
+ .arte{justify-self:center;max-width:420px}
+ .cards{grid-template-columns:1fr 1fr}
+ .etapas{grid-template-columns:1fr 1fr;row-gap:30px;border-top:0}
+ .etapa{border-top:1px solid var(--linha)}
+ .lista-sinais{grid-template-columns:1fr 1fr}
+ .aval-caixa{grid-template-columns:1fr;gap:20px;text-align:left}
+ .retrato{max-width:380px}
+}
+@media (max-width:620px){
+ body{font-size:16px}
+ .previa-mais{display:none}
+ .topo{height:64px}
+ nav .botao span{display:none}
+ nav .botao{padding:11px 14px}
+ .marca-nome{font-size:19px}
+ .hero{padding:40px 0 56px}
+ .hero p.lead{font-size:17.5px}
+ .acoes .botao{width:100%;justify-content:center}
+ section{padding:68px 0}
+ .cards,.etapas,.lista-sinais{grid-template-columns:1fr}
+ .foto-hero .cartao-audio{display:none}
+ .foto-hero img{aspect-ratio:4/3;object-position:30% 30%}
+ .foto-hero{margin:8px 0 10px}
+ .retrato-foto img{aspect-ratio:4/3;object-position:80% 35%}
+ .card{display:grid;grid-template-columns:48px 1fr;column-gap:16px;row-gap:4px;padding:20px 18px}
+ .card .ico{grid-row:span 3;width:48px;height:48px}
+ .card h3{margin-top:0;font-size:19px}
+ .card .para{padding-top:4px}
+ .pilares .wrap{grid-template-columns:1fr;gap:16px}
+ .depo .google{position:static;margin:-12px 0 26px;display:inline-flex}
+ .foto-hero .faixa-amarela{left:-10px;bottom:-10px}
+ .videos{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .video b{font-size:13.5px}
+ .video{aspect-ratio:9/13;font-size:12.5px;padding:12px}
+ .logo b{font-size:20px}
+ .etapas{border-top:0;row-gap:0}
+ .etapa{border-top:1px solid var(--linha);padding:24px 0 26px}
+ .aval-caixa{padding:30px 26px}
+ .nota-grande{font-size:68px}
+ .info{padding:28px 24px}
+ .mapa{min-height:260px}
+ .cabeca{margin-bottom:36px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="previa"><b>Prévia</b> criada pela Byte &amp; Forma para a Audibem<span class="previa-mais"> · itens marcados “a confirmar” serão ajustados com vocês</span></div>
+
+<header>
+ <div class="wrap topo">
+  <a class="logo" href="#inicio" aria-label="Audibem Centro Auditivo, início"><span><b>AUDIBEM<svg viewBox="0 0 22 26" aria-hidden="true"><path d="M3 4a14 14 0 0 1 0 18M9 1a19 19 0 0 1 0 24M15 1.5a22 22 0 0 1 0 23" fill="none" stroke="#f5c518" stroke-width="2.6" stroke-linecap="round"/></svg></b><small>centro auditivo</small></span></a>
+  <nav aria-label="Principal">
+   <a href="#servicos">Serviços</a>
+   <a href="#como-funciona">Como funciona</a>
+   <a href="#profissional">Quem atende</a>
+   <a href="#depoimentos">Depoimentos</a>
+   <a href="#local">Endereço</a>
+   <a class="botao" href="https://wa.me/5587999594444?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4.3-.4.8-1.3a.5.5 0 0 0 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span>Agendar</span><span class="sr"> pelo WhatsApp (abre em nova aba)</span></a>
+  </nav>
+ </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+ <div class="wrap hero-grade">
+  <div>
+   <p class="rotulo">Ouvir melhor. Viver melhor.</p>
+   <h1>Cuidar da audição é cuidar da <em>qualidade de vida.</em></h1>
+   <p class="lead">Há mais de 17 anos em Garanhuns, a Audibem faz exames auditivos e adapta aparelhos auditivos com atendimento próximo da Dra. Patrícia Tenório Monteiro, fonoaudióloga.</p>
+   <div class="acoes">
+    <a class="botao" href="https://wa.me/5587999594444?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4.3-.4.8-1.3a.5.5 0 0 0 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Agendar pelo WhatsApp<span class="sr"> (abre em nova aba)</span></a>
+    <a class="botao claro" href="#servicos">Ver serviços</a>
+   </div>
+   <a class="selo" href="https://www.google.com/maps/place/?q=place_id:ChIJkytMqt0NBwcR-8vZ23vBeG0" target="_blank" rel="noopener"><strong>5,0</strong><span><span class="estrelas" aria-hidden="true">★★★★★</span><br>22 avaliações no Google</span><span class="sr"> (abre em nova aba)</span></a>
+  </div>
+  <div class="foto-hero"><div class="faixa-amarela" aria-hidden="true"></div><img src="img/recepcao.jpg" width="828" height="546" alt="Dra. Patrícia Tenório Monteiro na recepção da Audibem, com a logo do centro auditivo na parede">
+   <div class="cartao-audio">
+    <h3>Audiograma <span>ilustrativo</span></h3>
+    <svg viewBox="0 0 400 150" role="presentation">
+     <g stroke="#e2dccf" stroke-width="1">
+      <line x1="30" y1="10" x2="390" y2="10"/><line x1="30" y1="40" x2="390" y2="40"/><line x1="30" y1="70" x2="390" y2="70"/><line x1="30" y1="100" x2="390" y2="100"/><line x1="30" y1="130" x2="390" y2="130"/>
+     </g>
+     <g font-family="Inter,sans-serif" font-size="10" fill="#55656d">
+      <text x="0" y="14">0</text><text x="0" y="44">20</text><text x="0" y="74">40</text><text x="0" y="104">60</text><text x="0" y="134">80</text>
+      <text x="40" y="148">250</text><text x="98" y="148">500</text><text x="160" y="148">1k</text><text x="220" y="148">2k</text><text x="282" y="148">4k</text><text x="345" y="148">8k Hz</text>
+     </g>
+     <polyline points="50,28 110,31 168,40 228,58 290,82 352,96" fill="none" stroke="#26282c" stroke-width="2.5"/>
+     <g fill="#fff" stroke="#26282c" stroke-width="2.5"><circle cx="50" cy="28" r="5"/><circle cx="110" cy="31" r="5"/><circle cx="168" cy="40" r="5"/><circle cx="228" cy="58" r="5"/><circle cx="290" cy="82" r="5"/><circle cx="352" cy="96" r="5"/></g>
+    </svg>
+    <p>O exame mostra, frequência por frequência, como cada ouvido percebe os sons.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="pilares">
+ <div class="wrap">
+  <div class="pilar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.2"/></svg><div><b>Tecnologia atual</b><span>Aparelhos e exames com equipamentos modernos</span></div></div>
+  <div class="pilar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg><div><b>Atendimento especializado</b><span>Com a fonoaudióloga do começo ao fim</span></div></div>
+  <div class="pilar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><div><b>Conforto e discrição</b><span>Um ambiente tranquilo, sem pressa</span></div></div>
+ </div>
+</div>
+
+<section class="servicos" id="servicos">
+ <div class="wrap">
+  <div class="cabeca">
+   <p class="rotulo">Serviços</p>
+   <h2>Da avaliação ao aparelho, <em>no mesmo lugar.</em></h2>
+   <p>Exames para entender como está a sua audição e acompanhamento completo para quem usa ou vai usar aparelho auditivo.</p>
+  </div>
+  <div class="cards">
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9a5 5 0 1 1 9 3c-1 1.2-2 2-2 3.5a2.5 2.5 0 0 1-5 0"/><path d="M10 10a2 2 0 1 1 3 1.7"/></svg></div><h3>Audiometria tonal e vocal</h3><p>Mede como você ouve sons de diferentes frequências e como compreende a fala, em cada ouvido.</p><p class="para">Jovens, adultos e idosos</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="2"/><path d="M9 7V5h6v2M4 12h16"/></svg></div><h3>Audiometria ocupacional</h3><p>Exames para admissão, periódicos e demissão, conforme as exigências de saúde do trabalho.</p><p class="para">Para empresas e trabalhadores</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 12h3l2-5 3 10 3-7 2 4h5"/></svg></div><h3>Imitanciometria</h3><p>Avalia a orelha média: a mobilidade do tímpano e os reflexos do ouvido.</p><p class="para">Complementa a audiometria</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/><circle cx="12" cy="12" r="2"/></svg></div><h3>Exame otoneurológico</h3><p>Investiga queixas como tontura e desequilíbrio, relacionadas ao sistema auditivo e vestibular.</p><p class="para">Mediante indicação</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0"/><path d="M15.5 6.5a1.6 1.6 0 0 1 0 3"/></svg></div><h3>Teste da orelhinha</h3><p>Triagem auditiva neonatal por emissões otoacústicas: rápida, indolor, feita com o bebê tranquilo.</p><p class="para">Para recém-nascidos</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4.5a5 5 0 0 1 4 4.9c0 2.4-1.6 3.4-2.4 4.5S14 16 14 17.5A2.5 2.5 0 0 1 9 18"/><path d="M8 9.5V8a2 2 0 0 1 4 0v4"/><circle cx="6" cy="17" r="1.6"/></svg></div><h3>Aparelhos auditivos</h3><p>Indicação, adaptação e regulagem do aparelho para a sua rotina, com manutenção e limpeza.</p><p class="para">Venda, adaptação e manutenção</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="como-funciona">
+ <div class="wrap">
+  <div class="cabeca">
+   <p class="rotulo">Como funciona</p>
+   <h2>Um atendimento <em>sem pressa,</em> passo a passo.</h2>
+  </div>
+  <div class="etapas">
+   <div class="etapa"><h3>Conversa inicial</h3><p>Você conta o que tem notado: dificuldade para ouvir, zumbido ou incômodo.</p></div>
+   <div class="etapa"><h3>Exames</h3><p>Audiometria e, quando indicado, imitanciometria, em ambiente preparado.</p></div>
+   <div class="etapa"><h3>Resultado explicado</h3><p>O resultado é explicado com calma, e você entende cada próximo passo.</p></div>
+   <div class="etapa"><h3>Acompanhamento</h3><p>Se houver indicação de aparelho, a adaptação e os ajustes são acompanhados de perto.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sinais">
+ <div class="wrap">
+  <div class="cabeca">
+   <p class="rotulo">Quando procurar uma avaliação</p>
+   <h2>Pequenos sinais do dia a dia <em>merecem atenção.</em></h2>
+   <p>Se você ou alguém da família se reconhece em algum deles, uma avaliação auditiva ajuda a entender o que está acontecendo.</p>
+  </div>
+  <ul class="lista-sinais">
+   <li>Pedir com frequência para as pessoas repetirem o que disseram.</li>
+   <li>Aumentar muito o volume da TV ou do celular.</li>
+   <li>Ter dificuldade para acompanhar conversas em lugares com barulho.</li>
+   <li>Ouvir zumbido ou chiado no ouvido.</li>
+   <li>Sentir que os sons parecem abafados.</li>
+   <li>Recém-nascido que ainda não fez o teste da orelhinha.</li>
+  </ul>
+  <p class="nota">Conteúdo informativo. Só a avaliação com um profissional de fonoaudiologia indica o que é adequado para cada pessoa.</p>
+ </div>
+</section>
+
+<section id="profissional">
+ <div class="wrap prof-grade">
+  <div class="retrato-foto"><img src="img/consultorio.jpg" width="828" height="804" loading="lazy" alt="Dra. Patrícia Tenório Monteiro em atendimento no consultório da Audibem"></div>
+  <div class="prof">
+   <p class="rotulo">Quem atende</p>
+   <h2>Atendimento próximo, <em>do começo ao fim.</em></h2>
+   <p>Na Audibem, quem conduz os exames e a adaptação dos aparelhos é a Dra. Patrícia Tenório Monteiro, fonoaudióloga. Cada pessoa é atendida com tempo para tirar dúvidas e entender o próprio resultado.</p>
+   <p>A atualização é constante: a Dra. Patrícia participa de congressos e encontros da área, como o Congresso Brasileiro de Fonoaudiologia e o Encontro Internacional sobre Próteses Auditivas.</p>
+   <div class="marcos"><span><b>17+</b> anos de Audibem</span><span>Congressos e atualização</span><span>Atendimento personalizado</span></div>
+   <div class="ident"><strong>Dra. Patrícia Tenório Monteiro</strong><span>Fonoaudióloga · CRFa 4-7851</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="depo" id="depoimentos">
+ <div class="wrap">
+  <div class="cabeca">
+   <p class="rotulo">Depoimentos</p>
+   <h2>Quem foi atendido <em>conta como foi.</em></h2>
+   <p>Vídeos de pacientes da Audibem, publicados com a autorização de cada um.</p>
+  </div>
+  <a class="google" href="https://www.google.com/maps/place/?q=place_id:ChIJkytMqt0NBwcR-8vZ23vBeG0" target="_blank" rel="noopener"><strong>5,0</strong><span><span class="estrelas" aria-hidden="true">★★★★★</span><br>22 avaliações no Google · ver todas <span aria-hidden="true">↗</span></span><span class="sr"> (abre em nova aba)</span></a>
+  <div class="videos">
+   <div class="video"><i></i><b>Depoimento em vídeo</b>Espaço reservado para os vídeos que a Audibem já publica no Instagram</div>
+   <div class="video"><i></i><b>Depoimento em vídeo</b>Cada vídeo entra só com autorização por escrito do paciente</div>
+   <div class="video"><i></i><b>Depoimento em vídeo</b>O vídeo só carrega quando a pessoa toca para assistir</div>
+  </div>
+ </div>
+</section>
+
+
+<section id="local">
+ <div class="wrap">
+  <div class="cabeca">
+   <p class="rotulo">Endereço e horários</p>
+   <h2>No Heliópolis, <em>em Garanhuns.</em></h2>
+  </div>
+  <div class="local-grade">
+   <div class="info">
+    <div class="bloco"><h3>Endereço</h3><address>Av. Djalma Dutra, 276, sala 05A<br>Heliópolis, Garanhuns (PE)<br>CEP 55296-288</address></div>
+    <div class="bloco"><h3>Horário de atendimento</h3>
+     <table class="horas"><tbody>
+      <tr><td>Segunda a sexta</td><td>8h às 17h30 <span class="confirmar">pausa no almoço?</span></td></tr>
+      <tr><td>Sábado e domingo</td><td class="fechado">Fechado</td></tr>
+     </tbody></table>
+    </div>
+    <div class="bloco"><h3>Contato</h3><address>WhatsApp: <a href="https://wa.me/5587999594444" target="_blank" rel="noopener">(87) 99959-4444<span class="sr"> (abre em nova aba)</span></a><br>Telefone: <a href="tel:+558730252498">(87) 3025-2498</a><br>E-mail: <a href="mailto:audibem@hotmail.com">audibem@hotmail.com</a><br>Instagram: <a href="https://www.instagram.com/audibem/" target="_blank" rel="noopener">@audibem<span class="sr"> (abre em nova aba)</span></a></address></div>
+    <div class="bloco"><h3>Também em Arcoverde</h3><address>Exames auditivos no Hospital Memorial Arcoverde. <span class="confirmar">a confirmar</span></address></div>
+   </div>
+   <a class="mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Audibem%20Centro%20Auditivo%20Garanhuns&amp;query_place_id=ChIJkytMqt0NBwcR-8vZ23vBeG0" target="_blank" rel="noopener">
+    <svg class="ruas" viewBox="0 0 400 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="340" fill="#f1efe8"/><g stroke="#fbf8f2" stroke-linecap="round"><path d="M-10 250 L420 150" stroke-width="16"/><path d="M120 -10 L180 360" stroke-width="10"/><path d="M-10 90 L420 60" stroke-width="7"/><path d="M300 -10 L260 360" stroke-width="7"/><path d="M-10 320 L420 290" stroke-width="6"/></g><g fill="#e4e1d8"><rect x="20" y="110" width="80" height="60" rx="6"/><rect x="200" y="80" width="50" height="50" rx="6"/><rect x="300" y="190" width="80" height="60" rx="6"/></g></svg>
+    <span class="rotulo-mapa-rua" style="left:8%;top:62%;transform:rotate(-13deg)" aria-hidden="true">Av. Djalma Dutra</span><span class="rotulo-mapa-rua" style="right:8%;top:12%" aria-hidden="true">Heliópolis</span>
+    <svg class="pino" viewBox="0 0 40 52" aria-hidden="true"><path d="M20 0a20 20 0 0 1 20 20c0 15-20 32-20 32S0 35 0 20A20 20 0 0 1 20 0z" fill="#26282c"/><circle cx="20" cy="20" r="7" fill="#f5c518"/></svg>
+    <span class="rotulo-mapa">Abrir no Google Maps <span aria-hidden="true">↗</span><span class="sr"> (abre em nova aba)</span></span>
+   </a>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="cabeca"><p class="rotulo">Dúvidas frequentes</p><h2>Antes de <em>agendar.</em></h2></div>
+  <div class="faq">
+   <details><summary>Preciso de pedido médico para fazer audiometria?</summary><p>Depende da situação e, em alguns casos, do convênio. Fale com a equipe pelo WhatsApp e explique o seu caso, que você recebe a orientação certa antes de vir. <span class="confirmar">a confirmar com a Audibem</span></p></details>
+   <details><summary>Quanto tempo dura o exame?</summary><p>A audiometria costuma levar de 20 a 40 minutos, incluindo a conversa inicial. <span class="confirmar">a confirmar com a Audibem</span></p></details>
+   <details><summary>O teste da orelhinha dói?</summary><p>Não. É um exame rápido e indolor, feito de preferência com o bebê tranquilo ou dormindo.</p></details>
+   <details><summary>Vocês fazem manutenção de aparelho comprado em outro lugar?</summary><p>Entre em contato pelo WhatsApp com a marca e o modelo do seu aparelho para verificar. <span class="confirmar">a confirmar com a Audibem</span></p></details>
+  </div>
+ </div>
+</section>
+
+<section class="final">
+ <div class="wrap">
+  <h2>Ouvir melhor começa com <em>uma conversa.</em></h2>
+  <p>Agende seu atendimento pelo WhatsApp. A equipe responde e combina o melhor horário para você.</p>
+  <a class="botao" href="https://wa.me/5587999594444?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener">Agendar pelo WhatsApp<span class="sr"> (abre em nova aba)</span></a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="rodape">
+   <div><strong>Audibem Centro Auditivo</strong><br>Av. Djalma Dutra, 276, sala 05A · Heliópolis · Garanhuns (PE)<br>WhatsApp (87) 99959-4444 · (87) 3025-2498 · audibem@hotmail.com</div>
+   <div>Responsável técnica: Dra. Patrícia Tenório Monteiro<br>Fonoaudióloga · CRFa 4-7851</div>
+  </div>
+  <div class="credito"><span>© 2026 Audibem Centro Auditivo</span><a href="https://byteeforma.com.br" target="_blank" rel="noopener">Prévia desenvolvida por <b style="color:#fff;font-weight:600">Byte &amp; Forma</b><span class="sr"> (abre em nova aba)</span></a></div>
+ </div>
+</footer>
+
+</body>
+</html>
